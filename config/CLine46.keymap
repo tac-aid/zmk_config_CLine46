@@ -127,7 +127,7 @@
 &kp ESC          &kp F1   &kp F2    &kp F3    &kp F4    &none                            /* | */                  &kp COLON   &kp NUMBER_1   &kp NUMBER_2   &kp NUMBER_3   &none          &kp BSPC
 &sk LA(LGUI)     &kp F5   &kp F6    &kp F7    &kp F8    &kp LC(LS(LA(F7)))               /* | */                  &kp DOT     &kp NUMBER_4   &kp NUMBER_5   &kp NUMBER_6   &none          &none
 &none            &kp F9   &kp F10   &kp F11   &kp F12   &kp LA(F7)                       /* | */                  &kp SLASH   &kp NUMBER_7   &kp NUMBER_8   &kp NUMBER_9   &kp NUMBER_0   &none
-                 &none    &none     &none     &none     &trans              &none        /* | */  &sk LC(LALT)    &trans                                    &none          &none
+                 &none    &none     &none     &none     &trans              &none        /* | */  &sk LC(LGUI)    &trans                                    &none          &none
             >;
         };
 
